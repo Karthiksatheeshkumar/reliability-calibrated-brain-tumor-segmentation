@@ -1,0 +1,23 @@
+dataset:
+  name: "BraTS2018"
+  root_dir: "data/raw"
+  processed_dir: "data/processed"
+
+modalities:
+  - "flair"
+  - "t1"
+  - "t1ce"
+  - "t2"
+
+segmentation:
+  label_name: "seg"
+  labels:
+    background: 0
+    necrotic_non_enhancing: 1
+    edema: 2
+    enhancing_tumor: 4
+
+preprocessing:
+  target_shape: [128, 128, 128]
+  normalization: "z_score"
+  random_flip: true
